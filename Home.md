@@ -1,5 +1,6 @@
 
 # Welcome to the Team-Bravo wiki!
+Click ```Pages``` over to the right for a navigation menu
 
 ## Team Agreements
 
