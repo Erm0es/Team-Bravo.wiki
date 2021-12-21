@@ -15,7 +15,7 @@ Click ```Pages``` over to the right for a navigation menu
 * We respect established time-boxes
 * If something comes up that means we cannot respect time-boxes we notify team in advance, in the teams' Discord channel
 * Try to time-block group assignments so as to have AT LEAST a 5 minute break after 60 minutes of work
-* Try to use breaks wisely e.g. do something that gives you energy and a clearer mind – walk, get some fresh air, streak across your lawn, etc.
+* Try to use breaks wisely e.g. do something that gives you energy and a clearer mind – walk, get some fresh air, streak across your neighbours' lawn, etc.
 * We have at least a 45 minute lunch break
 
 ***
