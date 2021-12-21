@@ -1,13 +1,56 @@
+
 # Welcome to the Team-Bravo wiki!
 
 ## Team Agreements
 
-### Meetings / Times / Time-boxing:
+### First and foremost:
+* #### Work is not everything = aim for a healthy work-life balance
+
+### Communication / Meetings / Times / Time-boxing:
 * Workdays 09:00 - 16:00
-* Meetings every workday 09:00
+* Meetings every workday 09:00 except for days when lectures start 09:00 
 * Pre-planning / Sprint Zero meetings takes as long as needed (max time-box?)
 * When sprint has started: Daily stand-ups 09:00 - 09:15
 * We respect established time-boxes
+* If something comes up that means we cannot respect time-boxes we notify team in advance, in the teams' Discord channel
+* Try to time-block group assignments so as to have AT LEAST a 5 minute break after 60 minutes of work
+* Try to use breaks wisely e.g. do something that gives you energy and a clearer mind – walk, get some fresh air, streak across your lawn, etc.
+* We have at least a 45 minute lunch break
+
+***
+
+### Technical – apps, frameworks, etc.
+#### Communication
+* We do text and voice chat on our channel on Discord  
+  * If there is alot of background noise we try to show respect by muting or using Push To Talk
+* Teams for meetings with teacher / mentor
+* Slack for communicating in text with teacher / mentor
+
+#### Programming
+* Integrated Development Environment (IDE): Visual Studio Code (VSC)
+  * Extensions:
+    * Prettier
+  * Frameworks / libraries:
+    * node.js
+
+#### Project management / overview
+* GitHub Projects
+* FigJam
+
+#### Mock-ups & Design
+* FigJam (WBS)
+* Whimsical (wireframing)
+* Figma (design)
+
+***
+
+### Branching
+In order from "earlier" to "later" in development process:
+1. One branch per Issue (named
+
+1. (For larger projects: one development / testing branch)
+
+1. One production branch
 
 ### Definition of Ready:
 
@@ -23,75 +66,97 @@ To enter “To Do” / “Ready for development” PBI’s has to be:
 
 ### Definition of Done:
 
-To enter “Done” PBI's has to be:
+To enter “Done” PBI's has to:
 
-1. Structured according to
-1. agreements on “Best Practice”
+1. Be structured according to agreements on “Best Practice”
 
-1. Reviewed
+1. Have 2 completed reviews + approvals by at least 2 reviewers other than author
 
-1. Tested in accordance with Acceptance Criteria
+1. Be tested in accordance with Acceptance Criteria by at least 2 testers other than author
 
-1. Documented / commented
+1. Documented / commented in accordance with Best Practice
+
+1. Have a pull request connected to the Issue
+
+***
 
 ### Best Practice:
-**HTML**
 
+#### General
+1. Work In Progress (WIP) Limit: 1 sprint item per person
+1. [Atomic commits](https://curiousprogrammer.dev/blog/why-i-create-atomic-commits-in-git/)
+1. Use camelCase when naming
+1. Comment as much as needed but not more
+
+1. In Progress
+#### HTML
+
+1. Use Semantic HTML
 1. Use Meaningful Title Tags
 1. Use Descriptive Meta Tags
 1. Use Divs to Divide Your Layout into Major Sections
 1. Bad Practice: Inline Styles
-1. cC
 
-**CSS (Sass)**
+#### CSS (Sass)
 
 1. Sass file for every element
 1. Meaningful and descriptive tags and names
-1. cC
 
-**JavaScript**
+#### JavaScript
 
 1. Use english
 1. Call things by their name — easy, short and readable variable and function names
-1. cC
 1. Avoid globals
-1. Comment as much as needed but not more
 1. Use shortcut notation when it makes sense
 1. Modularize — one function per task
 1. Avoid heavy nesting
 1. Add functionality with JavaScript, don’t create too much content
-1. One function per task, till exempel: En funktion som skall skapa en meny (createMenu) skall bara skapa själva menyn och inte hämta bilder. Då skall funktionen createMenu kalla på funktionen createPicture(), om menyn behöver bilder
+1. One function per task, i.e.: A function used to create a menu (createMenu) should create only the menu itself – not render pictures. If there's a need for pictures you call the function createPicture() inside of createMenu().
 
-**User Stories / PBI’s**
+#### User Stories / PBI’s
 
-1. As a <user> ->
-I want <action / functionality> ->
-(So that I can <goal, benefit, value>).
+1. As a USER ->
+I want ACTION / FUNCTIONALITY ->
+(So that I can GOAL, BENEFIT, VALUE).
 
-1. According to INVEST:
+1. According to INVEST ([Wikipedia](https://en.wikipedia.org/wiki/INVEST_(mnemonic))):
 
-**Independent**
-
+      * **Independent**  
 You want user stories to be independent of each other so you can freely move them around your product backlog as priorities shift.
 
-**Negotiable**
+      * **Negotiable**  
+You lay down the details of a user story in collaboration between your customer and the team that’ll implement it. This collaboration includes                   negotiating the scope: what the implementation will and won’t include.
 
-You lay down the details of a user story in collaboration between your customer and the team that’ll implement it. This collaboration includes negotiating the scope: what the implementation will and won’t include.
-
-**Valuable**
-
+      * **Valuable**  
 A good user story has value to the customer (which may be an internal user). Without that value, there’s no point in putting any effort into the story.
 
-**Estimable**
-
+      * **Estimable**  
 If you can’t estimate a story, it means you don’t yet understand the scope well enough, or the scope is too big to estimate easily. You don’t need exact estimates, but when you can estimate a story it’s also more negotiable. Plus you’ll be able to differentiate between valuable low effort and not so valuable high effort stories.
 
-**Small**
-
+      * **Small**  
 You want the effort to implement a user story to be small. At  most a few weeks (by one person), though many teams use ‘a few days’ as their limit. Smaller stories are easier to estimate. Big stories are harder to estimate, and thus less negotiable.
 
-**Testable**
+      * **Testable**  
+If your customer, in collaboration with and helped by the implementing team, can’t tell you how to verify you’ve implemented what s/he wants, you haven’t created enough clarity about the story yet. Writing down the acceptance criteria, also known as specification by example in BDD, before implementing the story, makes a team more productive by avoiding rework as a result of misunderstandings  
 
-If your customer, in collaboration with and helped by the implementing team, can’t tell you how to verify you’ve implemented what s/he wants, you haven’t created enough clarity about the story yet. Writing down the acceptance criteria, also known as specification by example in BDD, before implementing the story, makes a team more productive by avoiding rework as a result of misunderstandings
+***
 
-Source: [Wikipedia](https://en.wikipedia.org/wiki/INVEST_(mnemonic))
+**Directory & file structure (placeholder / mock-up)**
+```
+project
+│   README.md
+│   file001.txt    
+│
+└───folder1
+│   │   file011.txt
+│   │   file012.txt
+│   │
+│   └───subfolder1
+│       │   file111.txt
+│       │   file112.txt
+│       │   ...
+│   
+└───folder2
+    │   file021.txt
+    │   file022.txt
+```
