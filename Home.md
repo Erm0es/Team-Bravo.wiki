@@ -50,7 +50,7 @@ Branches - "Ticket [GitHub task number]"
 Pull requests - "Ticket [GitHub task number]"
 
 #### Programming
-BEM-inspired = sectionElement, i.e. eventsHeaderContainer, eventsContainer
+BEM-inspired = sectionElementModifier, i.e. eventsHeaderContainer, eventsContainer
 
 ### Commits  
 
