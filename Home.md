@@ -44,6 +44,15 @@ Click ```Pages``` over to the right (Desktop) for a navigation menu
 * Figma (design)
 
 ***
+### Naming
+#### Project management / overview  
+Branches - "Ticket [GitHub task number]"
+Pull requests - "Ticket [GitHub task number]"
+
+#### Programming
+BEM-inspired = sectionElement, i.e. eventsHeaderContainer, eventsContainer
+
+### Commits  
 
 ### Branching
 In order from "earlier" to "later" in development process:
