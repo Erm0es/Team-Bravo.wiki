@@ -97,10 +97,9 @@ To enter “Done” PBI's has to:
 1. [Atomic commits](https://curiousprogrammer.dev/blog/why-i-create-atomic-commits-in-git/)
 1. Use camelCase when naming
 1. Comment as much as needed but not more
-
 1. In Progress
-#### HTML
 
+#### HTML
 1. Use Semantic HTML
 1. Use Meaningful Title Tags
 1. Use Descriptive Meta Tags
@@ -108,12 +107,10 @@ To enter “Done” PBI's has to:
 1. Bad Practice: Inline Styles
 
 #### CSS (Sass)
-
 1. Sass file for every element
 1. Meaningful and descriptive tags and names
 
 #### JavaScript
-
 1. Use english
 1. Call things by their name — easy, short and readable variable and function names
 1. Avoid globals
@@ -124,7 +121,6 @@ To enter “Done” PBI's has to:
 1. One function per task, i.e.: A function used to create a menu (createMenu) should create only the menu itself – not render pictures. If there's a need for pictures you call the function createPicture() inside of createMenu().
 
 #### User Stories / PBI’s
-
 1. As a USER ->
 I want ACTION / FUNCTIONALITY ->
 (So that I can GOAL, BENEFIT, VALUE).
@@ -148,6 +144,16 @@ You want the effort to implement a user story to be small. At  most a few weeks 
 
       * **Testable**  
 If your customer, in collaboration with and helped by the implementing team, can’t tell you how to verify you’ve implemented what s/he wants, you haven’t created enough clarity about the story yet. Writing down the acceptance criteria, also known as specification by example in BDD, before implementing the story, makes a team more productive by avoiding rework as a result of misunderstandings  
+
+#### Acceptance Criteria
+1. 'Given' beskriver det inititala sammanhanget/kontext för exemplet  
+'When’ beskriver aktiviteten som aktören i systemet gör eller den som är berörd  
+'Then’ beskriver det förväntade resultatet av aktiviviteten
+
+    Feature: returned items go back to stock  
+    (Given) In order to keep track of stock  
+    (When) As a store owner  
+    (Then) I want to add items back to stock when they are returned
 
 ***
 
