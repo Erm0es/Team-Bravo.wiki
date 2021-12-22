@@ -30,7 +30,7 @@ Click ```Pages``` over to the right (Desktop) for a navigation menu
 #### Programming
 * Integrated Development Environment (IDE): Visual Studio Code (VSC)
   * Extensions:
-    * Prettier
+    * _Prettier_ with default settings (80 characters / line, 2 space indentation)
   * Frameworks / libraries:
     * node.js
 
@@ -97,7 +97,6 @@ To enter “Done” PBI's has to:
 1. [Atomic commits](https://curiousprogrammer.dev/blog/why-i-create-atomic-commits-in-git/)
 1. Use camelCase when naming
 1. Comment as much as needed but not more
-1. In Progress
 
 #### HTML
 1. Use Semantic HTML
