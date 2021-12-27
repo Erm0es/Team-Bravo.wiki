@@ -64,19 +64,17 @@ In order from "earlier" to "later" in development process:
 
 ### Definition of Ready:
 
-To enter “To Do” / “Ready for development” PBI’s has to be:
+To enter “Ready for development”, PBI’s has to be:
 
-1. Refined according to agreements so that everyone agrees and understands what should be done -- see User Stories “Best Practice”
-
-1. Prioritized
+1. Refined according to agreements so that everyone agrees and understands what should be done -- see [User Stories](https://github.com/Erm0es/Team-Bravo/wiki#user-stories--pbis) and [Acceptance Criteria](https://github.com/Erm0es/Team-Bravo/wiki#acceptance-criteria)
 
 1. Estimated
 
-1. Acceptance criteria defined
+1. Prioritized
 
 ### Definition of Done:
 
-To enter “Done” PBI's has to:
+To enter “Done”, PBI's has to:
 
 1. Be structured according to agreements on “Best Practice”
 
@@ -84,7 +82,7 @@ To enter “Done” PBI's has to:
 
 1. Be tested in accordance with Acceptance Criteria by at least 2 testers other than author
 
-1. Documented / commented in accordance with Best Practice
+1. Be Documented / commented in accordance with Best Practice
 
 1. Have a pull request connected to the Issue
 
@@ -93,24 +91,26 @@ To enter “Done” PBI's has to:
 ### Best Practice:
 
 #### General
+1. Use english
 1. Work In Progress (WIP) Limit: 1 sprint item per person
 1. [Atomic commits](https://curiousprogrammer.dev/blog/why-i-create-atomic-commits-in-git/)
 1. Use camelCase when naming
 1. Comment as much as needed but not more
 
 #### HTML
-1. Use Semantic HTML
-1. Use Meaningful Title Tags
-1. Use Descriptive Meta Tags
-1. Use Divs to Divide Your Layout into Major Sections
-1. Bad Practice: Inline Styles
+_Bad Practice: Inline Styles_
+
+Use:  
+1. Semantic HTML
+1. Meaningful Title Tags
+1. Descriptive Meta Tags
+1. Divs to Divide Your Layout into Major Sections
 
 #### CSS (Sass)
 1. Sass file for every element
 1. Meaningful and descriptive tags and names
 
 #### JavaScript
-1. Use english
 1. Call things by their name — easy, short and readable variable and function names
 1. Avoid globals
 1. Use shortcut notation when it makes sense
