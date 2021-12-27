@@ -22,17 +22,17 @@ Click ```Pages``` over to the right (Desktop) for a navigation menu
 
 ### Technical – apps, frameworks, etc.
 #### Communication
-* We do text and voice chat on our channel on Discord  
+* We do text and voice chat on our channel on _Discord_  
   * If there is alot of background noise we try to show respect by muting or using Push To Talk
-* Teams for meetings with teacher / mentor
-* Slack for communicating in text with teacher / mentor
+* _Teams_ for meetings with teacher / mentor
+* _Slack_ for communicating in text with teacher / mentor
 
 #### Programming
 * Integrated Development Environment (IDE): Visual Studio Code (VSC)
   * Extensions:
     * _Prettier_ with default settings (80 characters / line, 2 space indentation)
   * Frameworks / libraries:
-    * node.js
+    * node.js (Runtime)
 
 #### Project management / overview
 * GitHub Projects
