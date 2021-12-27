@@ -46,11 +46,11 @@ Click ```Pages``` over to the right (Desktop) for a navigation menu
 ***
 ### Naming
 #### Project management / overview  
-Branches - "Ticket [GitHub task number]"
-Pull requests - "Ticket [GitHub task number]"
+* Branches - "Ticket [GitHub task number]"
+* Pull requests - "Ticket [GitHub task number]"
 
 #### Programming
-BEM-inspired = sectionElementModifier, i.e. eventsHeaderContainer, eventsContainer
+* BEM-inspired = sectionElementModifier, i.e. eventsHeaderContainer, eventsContainer
 
 ### Commits  
 
