@@ -127,7 +127,7 @@ In order from earlier to later in development process:
 
 To enter “Ready for development”, PBI’s has to be:
 
-1. Refined according to [Best Practice: PBI's](https://github.com/Erm0es/Team-Bravo/wiki#user-stories--pbis)
+1. Refined according to [Best Practice: PBI's](https://github.com/Erm0es/Team-Bravo/wiki#product-backlog-items--pbis)
 
 1. Split up Dependencies i.e. an item dependent items needs to be made and included together in sprint planning
 
