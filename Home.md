@@ -44,6 +44,7 @@ Note: This would benefit from being prioritized with regard to what's most impor
     * _Prettier_ with default settings (80 characters / line, 2 space indentation)
   * Frameworks / libraries:
     * node.js (Runtime)
+  * Source control: _Git_
 
 #### Project management / overview
 * GitHub Projects
@@ -157,6 +158,8 @@ To enter “Done”, PBI's has to:
 1. Have a pull request connected to the Issue
 
 1. Be merged by someone else than assignee
+
+** 1. Go through PBI's once more to see to that they are clear for everyone. They should be understandable and testable. Testable - link wireframe on whimsical. ** 
 
 ***
 
