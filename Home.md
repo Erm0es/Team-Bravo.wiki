@@ -59,8 +59,8 @@ Note: This would benefit from being prioritized with regard to what's most impor
 
 ### Naming
 #### Project management / overview  
-* Branches - "Ticket [GitHub task number]"
-* Pull requests - "Ticket [GitHub task number]"
+* Branches - "ticket-[GitHub task number]"
+* Pull requests - "ticket-[GitHub task number]"
 
 #### Code
 * BEM-inspired camelCase = sectionElementModifier, i.e. eventsHeaderContainer, eventsContainer
