@@ -63,28 +63,20 @@ Note: This would benefit from being prioritized with regard to what's most impor
 * Pull requests - GitHub default i.e. "Ticket [GitHub task number]"
 
 #### Code
-* BEM-inspired camelCase = sectionElementModifier, i.e. eventsHeaderContainer, eventsContainer
+* BEM-inspired camelCase = section(in fact, "Block") ElementModifier, i.e. eventsHeaderContainer, eventsContainer
 
 ***
 
 ### Product Backlog Items / PBI’s
 PBI's are established in Sprint Zero / pre-planning meetings with regard to the Product Owner's (PO) declared requirements. Dependencies, prioritization and further refinement of PBI's is the responsibility of the PO in cooperation with rest of team.
 
-PBI's are formulated as **User Stories**:
-* As a [user] ->
-I want [action / functionality] ->
-(So that I can [Goal, benefit, value].
+PBI's are formulated as _User Stories_:
+* As a [user category], I want [action / functionality], so that I can get / have [goal, benefit, value].
 
-PBI's are made clear and testable by defining **Acceptance Criteria**
-* 'Given' beskriver det inititala sammanhanget/kontext för exemplet  
-'When' beskriver aktiviteten som aktören i systemet gör eller den som är berörd  
-'Then' beskriver det förväntade resultatet av aktiviviteten
-
-    Feature: returned items go back to stock  
-    (Given) In order to keep track of stock  
-    (When) As a store owner  
-    (Then) I want to add items back to stock when they are returned
-
+PBI's are made clear and testable by defining _Acceptance Criteria_:
+* _Given_: The user is in some kind of context  
+_When_: The user makes some kind of action  
+_Then_: Desired outcome takes place
 
 * PBI's should, as long as it's reasonable, be defined with regard to INVEST ([Wikipedia](https://en.wikipedia.org/wiki/INVEST_(mnemonic))):
 
@@ -109,7 +101,10 @@ If your customer, in collaboration with and helped by the implementing team, can
 ***
 
 ### Commits  
-[Atomic commits](https://curiousprogrammer.dev/blog/why-i-create-atomic-commits-in-git/)
+Try using "atomic commits", that is, try to commit often enough – **frequently = better** – so that you can neatly summarize the commit in one clear message
+For further explanation and examples, see:  
+https://curiousprogrammer.dev/blog/why-i-create-atomic-commits-in-git/  
+https://www.aleksandrhovhannisyan.com/blog/atomic-git-commits/#3-atomic-commits-make-it-easier-to-complete-larger-tasks
 
 ***
 
@@ -174,9 +169,9 @@ _Bad Practice: Inline Styles_
 
 Use:  
 1. Semantic HTML
-1. Meaningful Title Tags
-1. Descriptive Meta Tags
-1. Divs to Divide Your Layout into Major Sections
+1. Meaningful title tags
+1. Descriptive meta tags
+1. Divs and <section> or whatever fits best, to divide your layout into major sections
 
 #### CSS (Sass)
 1. Sass file for every HTML section
@@ -186,10 +181,11 @@ Use:
 1. Call things by their name — easy, short and readable variable and function names
 1. Avoid globals
 1. Use shortcut notation when it makes sense
-1. Modularize — one function per task
 1. Avoid heavy nesting
-1. Add functionality with JavaScript, don’t create too much content
-1. One function per task, i.e.: A function used to create a menu (createMenu) should create only the menu itself – not render pictures. If there's a need for pictures you call the function createPicture() inside of createMenu().
+1. Add HTML functionality with JavaScript, don’t create too much content
+1. Separation of concerns
+1. Modularize -- split functions into modules
+1. One function per task (aka _single responsibility principle_), i.e.: A function used to create a menu (createMenu) should create only the menu itself – not render pictures. If there's a need for pictures you can for example call the function createPicture() inside of createMenu().
 
 ***
 
